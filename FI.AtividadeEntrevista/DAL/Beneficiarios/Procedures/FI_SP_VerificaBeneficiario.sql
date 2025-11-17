@@ -1,0 +1,11 @@
+CREATE PROCEDURE FI_SP_VerificaBeneficiario  
+    @CPF VARCHAR(14),  
+    @IdCliente BIGINT  
+AS  
+BEGIN  
+    SET NOCOUNT ON;  
+  
+    SELECT 1  
+    FROM BENEFICIARIOS WITH(NOLOCK)  
+    WHERE CPF = @CPF AND IDCLIENTE = @IdCliente;  
+END  

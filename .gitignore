@@ -1,0 +1,15 @@
+# Pasta do Visual Studio
+.vs/
+
+# Build temporário
+bin/
+obj/
+
+# Pacotes
+packages/
+
+# Outros arquivos temporários
+*.user
+*.suo
+*.cache
+*.log
